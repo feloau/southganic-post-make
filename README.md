@@ -1,4 +1,4 @@
-# southganic-post--make
+# southganic-post-make
 
 Images for Southganic posts (https://southganic.com). One folder per post, JPG only.
 
